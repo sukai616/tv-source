@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
+  "versionCode": 14,
+  "versionName": "1.0.13",
   "url": "https://raw.githubusercontent.com/sukai616/tv-source/master/apk/TVBox_release-java.apk",
-  "size": 33355334,
-  "sha256": "80fe3238ec8ff939e88ac3e634968d91aa71d62952c2ba118ed6bbd7a2e25fdb",
-  "log": "修复检查更新报错：更新清单与安装包改为多镜像依次回退（jsDelivr / ghfast.top / GitHub raw 直连）。原地址 gh-proxy.com 已被封站（全站 403），导致清单和安装包都取不到。换镜像不再需要重新发包，清单里的地址写 GitHub raw 规范地址，客户端自己展开镜像链",
+  "size": 33355068,
+  "sha256": "b58b7bfc9655c724ccd3c88a0fc81292519128d4a207c8ec35ac75c1236a5ddc",
+  "log": "修复检查更新报错：更新清单与安装包改为多镜像依次回退。根因是 gh-proxy.com 已封站（全站 403）。镜像顺序按实测调整为 ghfast.top（最新）→ jsDelivr（可能缓存滞后，放后面）→ GitHub raw 直连兜底；去掉了永远返回 JS 跳转页的 gh-proxy.net。镜像链失败会自动换下一个，不再单点故障",
   "force": false
 }
