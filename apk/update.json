@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
+  "versionCode": 15,
+  "versionName": "1.0.14",
   "url": "https://raw.githubusercontent.com/sukai616/tv-source/master/apk/TVBox_release-java.apk",
-  "size": 33355068,
-  "sha256": "b58b7bfc9655c724ccd3c88a0fc81292519128d4a207c8ec35ac75c1236a5ddc",
-  "log": "修复检查更新报错：更新清单与安装包改为多镜像依次回退。根因是 gh-proxy.com 已封站（全站 403）。镜像顺序按实测调整为 ghfast.top（最新）→ jsDelivr（可能缓存滞后，放后面）→ GitHub raw 直连兜底；去掉了永远返回 JS 跳转页的 gh-proxy.net。镜像链失败会自动换下一个，不再单点故障",
+  "size": 33355341,
+  "sha256": "1bff8973c363eee700b4513455d61982cf5305fef1299c9c64eb238bbb17b6bf",
+  "log": "修复下载链：安装包下载跳过 jsDelivr（它对单文件有 20MB 上限，30MB+ 的包必然 403）。清单仍保留 jsDelivr。新增 apkUrls 与单测覆盖",
   "force": false
 }
