@@ -54,6 +54,8 @@ http://116.237.170.51:7788/651632648
 http://116.237.170.51:7788/623899368
 #EXTINF:-1 group-title="省级卫视主选·相对（有警告）",浙江卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd
+#EXTINF:-1 group-title="省级卫视主选·相对（有警告）",安徽卫视
+http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="省级卫视主选·实测",江西卫视
 http://116.237.170.51:7788/783847495
 #EXTINF:-1 group-title="省级卫视主选·相对（有警告）",山东卫视
@@ -78,11 +80,21 @@ http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
 #EXTINF:-1 group-title="省级卫视主选·实测",陕西卫视
 http://116.237.170.51:7788/738910838
+#EXTINF:-1 group-title="省级卫视主选·相对（有警告）",甘肃卫视
+https://live.gstv.com.cn/live/oxfhvoy.m3u8
 #EXTINF:-1 group-title="省级卫视主选·实测",青海卫视
 http://116.237.170.51:7788/947472506
+#EXTINF:-1 group-title="省级卫视主选·相对（有警告）",宁夏卫视
+http://107.150.60.122/live/nxws.m3u8
+#EXTINF:-1 group-title="省级卫视主选·相对（有警告）",新疆卫视
+http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
 #EXTINF:-1 group-title="地方少儿主选·相对（有警告）",深圳卫视
 http://204.12.221.218:8181/3m1080p/szws.m3u8
 #EXTINF:-1 group-title="地方少儿主选·相对（有警告）",厦门卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
 #EXTINF:-1 group-title="地方少儿主选·实测",兵团卫视
 http://116.237.170.51:7788/956923145
+#EXTINF:-1 group-title="地方少儿主选·相对（有警告）",三沙卫视
+http://116.237.170.51:7788/961023778
+#EXTINF:-1 group-title="地方少儿主选·相对（有警告）",卡酷少儿
+http://192.151.150.154/live/btvkk.m3u8

@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-16 Beijing daytime/evening Mac; public exit queries Los Angeles AS906, NOT mainland/phone validation",
+  "reviewed": "2026-11-23 Beijing evening Mac; public exit queries Los Angeles AS906, NOT mainland/phone validation; 10-minute retest not completed",
   "policy": "Cross-subscription per-channel manual public allowlist; strict/relative separate; no auto-import, fake-live filler, adult content or inferred backend independence",
   "lists": [
     {
@@ -51,7 +51,13 @@
           "贵州卫视",
           "云南卫视",
           "深圳卫视",
-          "厦门卫视"
+          "厦门卫视",
+          "安徽卫视",
+          "甘肃卫视",
+          "宁夏卫视",
+          "新疆卫视",
+          "三沙卫视",
+          "卡酷少儿"
         ],
         "basic_only": []
       },
@@ -2524,6 +2530,45 @@
           }
         },
         {
+          "name": "安徽卫视",
+          "url": "http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "headers": {},
+          "reviewed_public_station": true,
+          "provenance": [
+            "bestfan-province.playlist",
+            "builtin-bestfan-all.playlist",
+            "builtin-cesu.playlist"
+          ],
+          "group_title": "省级卫视主选·相对（有警告）",
+          "relative_only": true,
+          "evidence": {
+            "date": "2026-11-23",
+            "role": "primary",
+            "identity_verified": true,
+            "identity_method": {
+              "file": "frames/_/d63af72eea.jpg",
+              "station": "安徽卫视",
+              "identity_verified": true,
+              "visible": "左上角红色“a”形台标并清楚写有“安徽卫视”；画面为焊接作业，未见错台。",
+              "reviewed_beijing": "2026-11-23 18:50:04 CST",
+              "frame": "frames/_/d63af72eea.jpg"
+            },
+            "sustained_seconds": 180,
+            "hls_supply_qualified": true,
+            "sustained_qualified": false,
+            "playable_sustained_sample": true,
+            "rounds_seconds": [
+              180
+            ],
+            "relative_reason": "今晚仅完成180秒持续样本，10分钟复验为0，不得写成10分钟严格通过。解码干净=False，供给比=1.0555136223449255。出口洛杉矶AS906，非大陆实测。",
+            "supply_ratio": 1.0555136223449255,
+            "clean_decode": false,
+            "longest_gap": 7.36277333299995,
+            "deficit": 0.0,
+            "failures": 0
+          }
+        },
+        {
           "name": "江西卫视",
           "url": "http://116.237.170.51:7788/783847495",
           "headers": {},
@@ -3042,7 +3087,15 @@
             "historical_supply_failures": 0,
             "limitations": "Single-day limited windows; no phone/peak-hour/mainland guarantee; request first-byte/first-complete-segment are NOT decoded first-frame; many entries share Migu backend; different relays are not proven independent backends; backup is separately measured, not necessarily independent.",
             "quality_scope": "profile on sampled resolved route; not every segment",
-            "best_decode_audio_requested": true
+            "best_decode_audio_requested": true,
+            "tonight_20261123": {
+              "identity_status": "unverified_pending_replacement",
+              "note": "今晚仅一帧为购物广告、未见广东卫视台标，且180秒未稳定。单帧不足以断定错台；保留v29相对条目，标注身份未核实、留待替换或多帧复核。不升格。",
+              "url": "http://204.12.221.218:8181/3m1080p/gdws.m3u8",
+              "stable": false,
+              "supply_ratio": 1.0398586269369554,
+              "frame": "frames/_/1d13fcb6fb.jpg"
+            }
           }
         },
         {
@@ -3571,6 +3624,44 @@
           }
         },
         {
+          "name": "甘肃卫视",
+          "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8",
+          "headers": {},
+          "reviewed_public_station": true,
+          "provenance": [
+            "bestfan-province.playlist",
+            "builtin-bestfan-all.playlist"
+          ],
+          "group_title": "省级卫视主选·相对（有警告）",
+          "relative_only": true,
+          "evidence": {
+            "date": "2026-11-23",
+            "role": "primary",
+            "identity_verified": true,
+            "identity_method": {
+              "file": "frames/_/ccbeff07f8.jpg",
+              "station": "甘肃卫视",
+              "identity_verified": true,
+              "visible": "左上角 GSTV 1“甘肃卫视综合”台标；画面为江桥城市航拍，底部新闻联播字幕。截于约19:08，属新闻联播转播时段，但本台台标清楚。",
+              "reviewed_beijing": "2026-11-23 19:17:00 CST",
+              "frame": "frames/_/ccbeff07f8.jpg"
+            },
+            "sustained_seconds": 180,
+            "hls_supply_qualified": true,
+            "sustained_qualified": false,
+            "playable_sustained_sample": true,
+            "rounds_seconds": [
+              180
+            ],
+            "relative_reason": "今晚仅完成180秒持续样本，10分钟复验为0，不得写成10分钟严格通过。解码干净=False，供给比=1.035753624820342。出口洛杉矶AS906，非大陆实测。",
+            "supply_ratio": 1.035753624820342,
+            "clean_decode": false,
+            "longest_gap": 5.174049041999751,
+            "deficit": 0.0,
+            "failures": 0
+          }
+        },
+        {
           "name": "青海卫视",
           "url": "http://116.237.170.51:7788/947472506",
           "headers": {},
@@ -3655,6 +3746,90 @@
             "limitations": "Single-day limited windows; no phone/peak-hour/mainland guarantee; request first-byte/first-complete-segment are NOT decoded first-frame; many entries share Migu backend; different relays are not proven independent backends; backup is separately measured, not necessarily independent.",
             "quality_scope": "profile on sampled resolved route; not every segment",
             "best_decode_audio_requested": true
+          }
+        },
+        {
+          "name": "宁夏卫视",
+          "url": "http://107.150.60.122/live/nxws.m3u8",
+          "headers": {},
+          "reviewed_public_station": true,
+          "provenance": [
+            "bestfan-province.playlist",
+            "builtin-bestfan-all.playlist",
+            "guovin-ipv4.playlist",
+            "guovin-result.playlist"
+          ],
+          "group_title": "省级卫视主选·相对（有警告）",
+          "relative_only": true,
+          "evidence": {
+            "date": "2026-11-23",
+            "role": "primary",
+            "identity_verified": true,
+            "identity_method": {
+              "file": "frames/_/1284355636.jpg",
+              "station": "宁夏卫视",
+              "identity_verified": true,
+              "visible": "左上角 NXTV 1“宁夏 / 综合”台标；办事大厅画面，底部新闻联播“各地积极拓宽住房公积金使用范围”。台标清楚，未见错台。",
+              "reviewed_beijing": "2026-11-23 19:17:00 CST",
+              "frame": "frames/_/1284355636.jpg"
+            },
+            "sustained_seconds": 180,
+            "hls_supply_qualified": true,
+            "sustained_qualified": false,
+            "playable_sustained_sample": true,
+            "rounds_seconds": [
+              180
+            ],
+            "relative_reason": "今晚仅完成180秒持续样本，10分钟复验为0，不得写成10分钟严格通过。解码干净=False，供给比=1.0668666434806215。出口洛杉矶AS906，非大陆实测。",
+            "supply_ratio": 1.0668666434806215,
+            "clean_decode": false,
+            "longest_gap": 18.025829000000158,
+            "deficit": 0.0,
+            "failures": 0
+          }
+        },
+        {
+          "name": "新疆卫视",
+          "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd",
+          "headers": {},
+          "reviewed_public_station": true,
+          "provenance": [
+            "bestfan-province.playlist",
+            "bjzhou.playlist",
+            "builtin-bestfan-all.playlist",
+            "builtin-bjzhou.playlist",
+            "builtin-cesu.playlist",
+            "builtin-collect.playlist",
+            "builtin-zbds-txt.playlist",
+            "collect-iptv.playlist"
+          ],
+          "group_title": "省级卫视主选·相对（有警告）",
+          "relative_only": true,
+          "evidence": {
+            "date": "2026-11-23",
+            "role": "primary",
+            "identity_verified": true,
+            "identity_method": {
+              "file": "frames/_/caa73617a4.jpg",
+              "station": "新疆卫视",
+              "identity_verified": true,
+              "visible": "左上角 XJTV 1“新疆卫视”台标；滑雪场报道，底部新闻联播字幕“新雪季开启 各地冰雪运动持续火热”。台标清楚，未见错台。",
+              "reviewed_beijing": "2026-11-23 19:20:16 CST",
+              "frame": "frames/_/caa73617a4.jpg"
+            },
+            "sustained_seconds": 180,
+            "hls_supply_qualified": true,
+            "sustained_qualified": false,
+            "playable_sustained_sample": true,
+            "rounds_seconds": [
+              180
+            ],
+            "relative_reason": "今晚仅完成180秒持续样本，10分钟复验为0，不得写成10分钟严格通过。解码干净=False，供给比=1.080611103177618。出口洛杉矶AS906，非大陆实测。",
+            "supply_ratio": 1.080611103177618,
+            "clean_decode": false,
+            "longest_gap": 9.537881083999764,
+            "deficit": 0.0,
+            "failures": 0
           }
         },
         {
@@ -3918,6 +4093,80 @@
             "quality_scope": "profile on sampled resolved route; not every segment",
             "best_decode_audio_requested": true
           }
+        },
+        {
+          "name": "三沙卫视",
+          "url": "http://116.237.170.51:7788/961023778",
+          "headers": {},
+          "reviewed_public_station": true,
+          "provenance": [
+            "builtin-cesu.playlist"
+          ],
+          "group_title": "地方少儿主选·相对（有警告）",
+          "relative_only": true,
+          "evidence": {
+            "date": "2026-11-23",
+            "role": "primary",
+            "identity_verified": true,
+            "identity_method": {
+              "file": "frames/_/71dd117dfe.jpg",
+              "station": "三沙卫视",
+              "identity_verified": true,
+              "visible": "左上同时有 CCTV-1 综合台标与蓝色波浪“三沙卫视”台标，右上有“CCTV融媒体 / 咪咕”字样；画面为沙漠航拍，左下新闻联播角标。截于新闻联播转播时段，本台台标清楚。",
+              "reviewed_beijing": "2026-11-23 19:30:20 CST",
+              "frame": "frames/_/71dd117dfe.jpg"
+            },
+            "sustained_seconds": 180,
+            "hls_supply_qualified": true,
+            "sustained_qualified": false,
+            "playable_sustained_sample": true,
+            "rounds_seconds": [
+              180
+            ],
+            "relative_reason": "今晚仅完成180秒持续样本，10分钟复验为0，不得写成10分钟严格通过。解码干净=True，供给比=1.111049021729034。出口洛杉矶AS906，非大陆实测。",
+            "supply_ratio": 1.111049021729034,
+            "clean_decode": true,
+            "longest_gap": 16.05269825000005,
+            "deficit": 0.0,
+            "failures": 0
+          }
+        },
+        {
+          "name": "卡酷少儿",
+          "url": "http://192.151.150.154/live/btvkk.m3u8",
+          "headers": {},
+          "reviewed_public_station": true,
+          "provenance": [
+            "builtin-gangaotai.playlist"
+          ],
+          "group_title": "地方少儿主选·相对（有警告）",
+          "relative_only": true,
+          "evidence": {
+            "date": "2026-11-23",
+            "role": "primary",
+            "identity_verified": true,
+            "identity_method": {
+              "file": "frames/_/2840e91f7b.jpg",
+              "station": "卡酷少儿",
+              "identity_verified": true,
+              "visible": "左上角红色 BRTV / KAKU 少儿台标；三维动画片森林与儿童，左下“爱宠时间”二维码。台标与卡酷少儿一致，未见错台。",
+              "reviewed_beijing": "2026-11-23 19:30:20 CST",
+              "frame": "frames/_/2840e91f7b.jpg"
+            },
+            "sustained_seconds": 180,
+            "hls_supply_qualified": true,
+            "sustained_qualified": false,
+            "playable_sustained_sample": true,
+            "rounds_seconds": [
+              180
+            ],
+            "relative_reason": "今晚仅完成180秒持续样本，10分钟复验为0，不得写成10分钟严格通过。解码干净=False，供给比=1.1043758962651362。出口洛杉矶AS906，非大陆实测。",
+            "supply_ratio": 1.1043758962651362,
+            "clean_decode": false,
+            "longest_gap": 13.238638958000138,
+            "deficit": 0.0,
+            "failures": 0
+          }
         }
       ],
       "cctv_baseline_qualified": [
@@ -3942,21 +4191,15 @@
         "CCTV-15",
         "CCTV-16"
       ],
-      "qualification_state": "43/57 target identities with scoped sustained evidence: strict24,relative19; not full smooth coverage",
+      "qualification_state": "49/57 target identities with scoped sustained evidence: strict24,relative25; 2026-11-23 added 6 relative (180s only, 10-min retest 0); Guangdong kept pending re-verify; not full smooth coverage; LA egress not mainland",
       "missing_targets": [
         "天津卫视",
         "内蒙古卫视",
-        "安徽卫视",
         "东南卫视",
         "广西卫视",
         "西藏卫视",
-        "甘肃卫视",
-        "宁夏卫视",
-        "新疆卫视",
-        "三沙卫视",
         "海峡卫视",
         "金鹰卡通",
-        "卡酷少儿",
         "浙江少儿"
       ]
     },
@@ -4010,7 +4253,11 @@
               600
             ],
             "reference": "evidence-2026-11-16.json#phoenix",
-            "limitations": "600s video decode completed, 15000 frames and zero dup/drop; paced reading lag warnings up to 8.092s; strict no-warning sample false. Relative fallback only."
+            "limitations": "600s video decode completed, 15000 frames and zero dup/drop; paced reading lag warnings up to 8.092s; strict no-warning sample false. Relative fallback only.",
+            "tonight_20261123": {
+              "note": "今晚180秒持续测量未取得供给数据，沿用既有相对条目，不删除、不升格。",
+              "stable": false
+            }
           }
         }
       ],
