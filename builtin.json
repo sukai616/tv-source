@@ -1,110 +1,110 @@
 {
-  "version": 30,
+  "version": 31,
   "vod": [
     {
       "name": "饭太硬",
       "url": "http://www.饭太硬.net/tv",
-      "remark": "JPEG外壳+Base64，已正确解码；2026-11-16 配置 49 站（CSP 46 / HTTP 3）；jar 1/1；CSP搜索/播放未做真机全量",
+      "remark": "JPEG外壳+Base64，已正确解码；2026-12-04 配置 50 站（CSP 47 / HTTP 3）；jar 1/1；CSP搜索/播放未做真机全量",
       "recommended": true
     },
     {
       "name": "备用1",
       "url": "http://fty.333232.xyz/tv",
-      "remark": "同源备用；2026-11-16 配置 49 站（CSP 46 / HTTP 3）；jar 1/1；CSP搜索/播放未做真机全量",
+      "remark": "同源备用；2026-12-04 配置 50 站（CSP 47 / HTTP 3）；jar 1/1；CSP搜索/播放未做真机全量",
       "backup": "饭太硬"
     },
     {
       "name": "备用2",
       "url": "http://fty.888484.xyz/tv",
-      "remark": "同源备用；2026-11-16 配置 49 站（CSP 46 / HTTP 3）；jar 1/1；CSP搜索/播放未做真机全量",
+      "remark": "同源备用；2026-12-04 配置 50 站（CSP 47 / HTTP 3）；jar 1/1；CSP搜索/播放未做真机全量",
       "backup": "饭太硬"
     },
     {
       "name": "肥猫",
       "url": "http://肥猫.net/",
-      "remark": "2026-11-16 配置 41 站（CSP 40 / HTTP 0）；jar 1/1；CSP搜索/播放未做真机全量",
+      "remark": "2026-12-04 配置 41 站（CSP 40 / HTTP 0）；jar 1/1；CSP搜索/播放未做真机全量",
       "recommended": true
     },
     {
       "name": "肥猫备用",
       "url": "http://hello.肥猫.net",
-      "remark": "2026-11-16 同为41站、同站点键与jar MD5 6a396033ae45；同源备用，不重复推荐",
+      "remark": "2026-12-04 同为 41 站、同站点键与 jar MD5 5c98ab9adb1c；同源备用，不重复推荐",
       "backup": "肥猫"
     },
     {
       "name": "王二小",
       "url": "http://new.王二小放牛娃.top",
-      "remark": "2026-11-16 配置 100 站（CSP 100 / HTTP 0）；jar 1/1；CSP搜索/播放未做真机全量",
+      "remark": "2026-12-04 配置 98 站（CSP 98 / HTTP 0）；jar 1/1；CSP搜索/播放未做真机全量",
       "recommended": true
     },
     {
       "name": "王二小备用",
-      "url": "https://9280.kstore.vip/newwex.json",
-      "remark": "2026-11-16 域名恢复；100站、同站点键与jar MD5 541366f5860c；非旧63站配置",
+      "url": "https://d.kstore.dev/download/9280/wex.json",
+      "remark": "2026-12-04 因 9280.kstore.vip 在系统 DNS / 8.8.8.8 无 A 记录，改用 kstore.dev 镜像；配置 98 站，与主源同站点键、同 jar MD5 8a3dc5169479；CSP搜索/播放未做真机全量",
       "backup": "王二小"
     },
     {
       "name": "小盒子",
       "url": "http://xhztv.top/xhz",
-      "remark": "2026-11-16 配置 54 站（CSP 50 / HTTP 4）；jar 1/1；CSP搜索/播放未做真机全量",
+      "remark": "2026-12-04 配置 54 站（CSP 50 / HTTP 4）；jar 1/1；CSP搜索/播放未做真机全量",
       "recommended": true
     },
     {
       "name": "摸鱼儿",
       "url": "http://我不是.摸鱼儿.top",
-      "remark": "2026-11-16 配置 111 站（CSP 111 / HTTP 0）；jar 1/1；CSP搜索/播放未做真机全量"
+      "remark": "2026-12-04 配置 104 站（CSP 104 / HTTP 0）；jar 1/1；CSP搜索/播放未做真机全量"
     },
     {
       "name": "摸鱼儿备用",
       "url": "http://www.y456y.com",
-      "remark": "同源备用；2026-11-16 配置 111 站（CSP 111 / HTTP 0）；jar 1/1；CSP搜索/播放未做真机全量",
+      "remark": "同源备用；2026-12-04 配置 104 站（CSP 104 / HTTP 0）；jar 1/1；CSP搜索/播放未做真机全量",
       "backup": "摸鱼儿"
     },
     {
       "name": "香雅情",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
-      "remark": "2026-11-16 配置 48 站（CSP 39 / HTTP 1）；采集列表 0/1，播放迹象 0/0；jar 1/1；保留CSP能力但不推荐CMS；CSP搜索/播放未做真机全量"
+      "remark": "2026-12-04 配置 48 站（CSP 39 / HTTP 1）；采集列表 0/1，播放迹象 0/0；jar 1/1；保留 CSP 能力但不推荐 CMS；CSP搜索/播放未做真机全量"
     },
     {
       "name": "南风",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/refs/heads/main/XC.json",
-      "remark": "2026-11-16 配置 93 站（CSP 92 / HTTP 1）；jar 2/2；CSP搜索/播放未做真机全量"
+      "remark": "2026-12-04 配置 98 站（CSP 97 / HTTP 1）；jar 1/2（Yoursmile.jar 可打开且含 classes.dex，但配置内 MD5 与现文件不一致，属脚本不合格，非整源失效）；不推荐；CSP搜索/播放未做真机全量"
     },
     {
       "name": "菜妮丝",
       "url": "https://tv.xn--yhqu5zs87a.top",
-      "remark": "2026-11-16 配置 37 站（CSP 36 / HTTP 1）；采集列表 1/1，播放迹象 0/1；jar 3/3；CSP搜索/播放未做真机全量"
+      "remark": "2026-12-04 配置 37 站（CSP 36 / HTTP 1）；采集列表 1/1，播放迹象 0/1；jar 3/3；CSP搜索/播放未做真机全量"
     },
     {
       "name": "少儿专线",
       "url": "http://xhztv.top/dc/少儿频道/api.json",
-      "remark": "2026-11-16 配置 30 站（CSP 25 / HTTP 0）；jar 2/2；CSP搜索/播放未做真机全量"
+      "remark": "2026-12-04 配置 30 站（CSP 25 / HTTP 0）；jar 2/2；CSP搜索/播放未做真机全量"
     },
     {
       "name": "高坡",
       "url": "https://tvbox-public.gaoops.top/",
-      "remark": "2026-11-16 配置 52 站（CSP 49 / HTTP 0）；jar 2/2；CSP搜索/播放未做真机全量"
+      "remark": "2026-12-04 配置 52 站（CSP 49 / HTTP 0）；jar 2/2；CSP搜索/播放未做真机全量"
     },
     {
       "name": "高坡备用",
       "url": "https://raw.giteeusercontent.com/gaoops404/tvbox-config/raw/main/tvbox.json",
-      "remark": "同源备用；2026-11-16 配置 52 站（CSP 49 / HTTP 0）；jar 2/2；CSP搜索/播放未做真机全量",
+      "remark": "同源备用；2026-12-04 配置 52 站（CSP 49 / HTTP 0）；jar 2/2；CSP搜索/播放未做真机全量",
       "backup": "高坡"
     },
     {
       "name": "Qist合集",
       "url": "https://qist.wyfc.qzz.io/jsm.json",
-      "remark": "2026-11-16 配置 162 站（CSP 113 / HTTP 15）；采集列表 6/8，播放迹象 1/6；jar 1/1；CSP搜索/播放未做真机全量"
+      "remark": "2026-12-04 配置 164 站（CSP 114 / HTTP 15）；采集列表 7/8，播放迹象 3/7；jar 1/1；CSP搜索/播放未做真机全量"
     },
     {
       "name": "小马",
       "url": "https://szyyds.cn/tv/x.json",
-      "remark": "2026-11-16 配置 62 站（CSP 40 / HTTP 22）；采集列表 7/8，播放迹象 1/7；jar 4/4；CSP搜索/播放未做真机全量"
+      "remark": "2026-12-04 配置 62 站（CSP 40 / HTTP 22）；采集列表 8/8，播放迹象 3/8；jar 4/4；CSP搜索/播放未做真机全量"
     },
     {
       "name": "短剧专线",
       "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
-      "remark": "2026-11-16 35个CSP站、jar有效，独立短剧定位；未发现成人站，未做真机播放，不列推荐"
+      "remark": "2026-12-04 35 个 CSP 站、jar 有效，独立短剧定位；未发现成人站，未做真机播放，不列推荐"
     }
   ],
   "live": [
