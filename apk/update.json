@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.15",
+  "versionCode": 17,
+  "versionName": "1.0.16",
   "url": "https://raw.githubusercontent.com/sukai616/tv-source/master/apk/TVBox_release-java.apk",
-  "size": 33356102,
-  "sha256": "9c31cc16f99cf4dc0a2f71fdccbc39073823e175f09b33b967d11183a0ab931f",
-  "log": "修复内置源刷新失败：内置源/清单/直播表里 12 处地址原来写死了已封的 gh-proxy.com（全站 403），导致清单格式解析失败。现统一改为 GitHub raw 规范地址，新增 MirrorUrls 在落地时统一改写镜像（ghfast.top → jsDelivr → 直连兜底），并兼容老安装里存着的旧镜像前缀。以后镜像再挂只改一处，不用重发包",
+  "size": 33356172,
+  "sha256": "730716f0ea53d41542f90901c370812ad5e2d524262fe80ed72ba661725276c7",
+  "log": "内置隐藏源新增 looomix 合集（普通与成人混装，仅密码解锁可见，不进公开清单）；公开离线点播同步 builtin 32 的宝盒接口。在线用户刷新远程清单即可使用宝盒接口，隐藏源需安装本包。",
   "force": false
 }
